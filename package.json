@@ -1,0 +1,25 @@
+{
+  "name": "ojekkit-backend",
+  "module": "src/index.ts",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "dev": "bun --watch src/index.ts",
+    "start": "bun run src/index.ts",
+    "test": "bun test",
+    "typecheck": "bunx tsc --noEmit"
+  },
+  "devDependencies": {
+    "@types/bun": "^1.4.4"
+  },
+  "peerDependencies": {
+    "typescript": "^7"
+  },
+  "dependencies": {
+    "@hono/zod-validator": "^0.9.1",
+    "@supabase/supabase-js": "^2.119.0",
+    "hono": "^4.13.18",
+    "ioredis": "^6.0.0",
+    "zod": "^4.6.7"
+  }
+}
